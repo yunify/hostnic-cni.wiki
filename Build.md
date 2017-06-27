@@ -1,0 +1,1 @@
+upload release build to appcenter bucket https://pek3a.qingstor.com/k8s-qingcloud/k8s/tool/hostnic.tar.gz
